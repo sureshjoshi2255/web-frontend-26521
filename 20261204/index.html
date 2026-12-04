@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ひだまりパン</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="index.html">店名</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--current" href="index.html">トップ</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html#popular">カードの見出し</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="about.html">お店について</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--button" href="index.html#contact">ご予約など</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__inner">
+        <div class="hero__body">
+          <h1 class="hero__title" id="hero-heading">[キャッチコピー]</h1>
+          <p class="hero__text">説明文説明文説明文説明文説明文説明文説明文</p>
+          <a class="hero__cta" href="#contact">バタン</a>
+        </div>
+        <div class="hero__visual" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="bread-section" id="popular" aria-labelledby="popular-heading">
+      <div class="bread-section__inner">
+        <h2 class="section-heading" id="popular-heading">カードの見出し</h2>
+        <div class="bread-section__list">
+          <article class="bread-card bread-card--featured">
+            <span class="bread-card__badge">人気</span>
+            <h3 class="bread-card__name">店名.説明.値段</h3>
+            
+          </article>
+
+          <article class="bread-card">
+            <h3 class="bread-card__name">店名.説明.値段</h3>
+          </article>
+
+          <article class="bread-card">
+            <h3 class="bread-card__name">店名.説明.値段</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="voices-section" aria-labelledby="voices-heading">
+      <div class="voices-section__inner">
+        <h2 class="section-heading" id="voices-heading">お客様の声</h2>
+        <div class="voices-section__list">
+          <article class="voice-card">
+            <p class="voice-card__quote">声の文章</p>
+            <p class="voice-card__author">— 30代・会社員</p>
+          </article>
+
+          <article class="voice-card">
+            <p class="voice-card__quote">声の文章</p>
+            <p class="voice-card__author">ーだれの声か</p>
+          </article>
+
+          <article class="voice-card">
+            <p class="voice-card__quote">声の文章</p>
+            <p class="voice-card__author">ーだれの声か</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" aria-labelledby="info-heading">
+      <div class="info-section__inner">
+        <h2 class="visually-hidden" id="info-heading">お知らせとよくある質問</h2>
+        <div class="info-section__grid">
+          <div class="news-box">
+            <h3 class="sub-heading">お知らせ</h3>
+            <ul class="news-box__list">
+              <li class="news-box__item">
+                <time class="news-box__date" datetime="2026-12-03">日付</time>
+                <span class="news-box__text">お知らせ</span>
+              </li>
+              <li class="news-box__item">
+                <time class="news-box__date" datetime="2026-12-01">日付</time>
+                <span class="news-box__text">お知らせ</span>
+              </li>
+              <li class="news-box__item">
+                <time class="news-box__date" datetime="2026-11-28">日付</time>
+                <span class="news-box__text">お知らせ</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="faq-box">
+            <h3 class="sub-heading">よくある質問</h3>
+            <div class="faq-box__list">
+              <details class="faq-item">
+                <summary class="faq-item__question">質問（押すと答えが開く）</summary>
+                <p class="faq-item__answer">[回答1]</p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-item__question">質問2</summary>
+                <p class="faq-item__answer">回答2</p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-item__question">質問3</summary>
+                <p class="faq-item__answer">[回答3]</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-section__inner">
+        <h2 class="section-heading" id="contact-heading">お問い合わせの見出し</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="contact-form__row">
+            <label class="contact-form__label" for="contact-name">お名前</label>
+            <input class="contact-form__input" id="contact-name" name="name" type="text" required>
+          </div>
+
+          <div class="contact-form__row">
+            <label class="contact-form__label" for="contact-email">メールアドレス</label>
+            <input class="contact-form__input" id="contact-email" name="email" type="email" required>
+          </div>
+
+          <div class="contact-form__row">
+            <label class="contact-form__label" for="contact-topic">お問い合わせ内容</label>
+            <select class="contact-form__select" id="contact-topic" name="topic" required>
+              <option value="">選択してください</option>
+              <option value="reserve">[選択肢1：パンのご予約など]</option>
+              <option value="lesson">[選択肢2：パン教室について]</option>
+              <option value="other">[選択肢3：その他]</option>
+            </select>
+          </div>
+
+          <div class="contact-form__row">
+            <label class="contact-form__label" for="contact-message">メッセージ</label>
+            <textarea class="contact-form__textarea" id="contact-message" name="message" rows="5" required></textarea>
+          </div>
+
+          <div class="contact-form__actions">
+            <button class="contact-form__submit" type="submit">送信する</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__columns">
+        <div class="site-footer__col">
+          <p class="site-footer__shop">ひだまりパン</p>
+          <p class="site-footer__text">[3 依頼書の住所]</p>
+        </div>
+        <div class="site-footer__col">
+          <p class="site-footer__heading">最寄り駅</p>
+          <p class="site-footer__text">[3 依頼書の最寄り駅]</p>
+        </div>
+        <div class="site-footer__col">
+          <p class="site-footer__heading">ご案内</p>
+          <p class="site-footer__text">[3 依頼書の営業時間・定休日]</p>
+        </div>
+      </div>
+      <p class="site-footer__copyright">&copy; ひだまりパン</p>
+    </div>
+  </footer>
+</body>
+</html>
