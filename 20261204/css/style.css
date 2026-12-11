@@ -107,6 +107,7 @@ body {
   margin: 0 0 24px;
   font-size: 24px;
   color: var(--main);
+  text-align: center;
 }
 
 .hero {
@@ -344,15 +345,12 @@ body {
 }
 
 .contact-section__inner {
-  max-width: 1040px;
+  max-width: 720px;
   margin: 0 auto;
 }
 
 .contact-form {
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 24px;
+  padding: 8px 0;
 }
 
 .contact-form__field {
@@ -362,18 +360,18 @@ body {
 .contact-form__label {
   display: block;
   margin-bottom: 6px;
-  font-weight: 700;
-  color: var(--ink);
+  font-size: 14px;
+  color: var(--muted);
 }
 
 .contact-form__input,
 .contact-form__select,
 .contact-form__textarea {
   width: 100%;
-  padding: 10px 12px;
+  padding: 12px 14px;
   border: 1px solid var(--border);
-  border-radius: 6px;
-  background-color: var(--bg);
+  border-radius: 4px;
+  background-color: var(--placeholder);
   color: var(--ink);
   font-family: inherit;
   font-size: 15px;
@@ -384,11 +382,12 @@ body {
 }
 
 .contact-form__submit {
+  width: 100%;
   padding: 12px 24px;
   background-color: var(--main);
   color: var(--surface);
   border: none;
-  border-radius: 6px;
+  border-radius: 4px;
   font-size: 15px;
   font-weight: 700;
   cursor: pointer;
@@ -546,8 +545,8 @@ body {
 }
 
 .site-footer {
-  padding: 40px 20px 28px;
-  background-color: var(--surface);
+  padding: 36px 20px 24px;
+  background-color: var(--placeholder);
   border-top: 1px solid var(--border);
 }
 
@@ -561,7 +560,9 @@ body {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 28px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
 }
 
 .site-footer__col {
@@ -576,7 +577,7 @@ body {
 }
 
 .site-footer__text {
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   font-size: 14px;
   color: var(--ink);
 }
@@ -588,7 +589,7 @@ body {
 }
 
 .site-footer__link-item {
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .site-footer__link {
